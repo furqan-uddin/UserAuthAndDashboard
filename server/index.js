@@ -5,7 +5,6 @@ import dotenv from "dotenv";
 dotenv.config({
     path : "./.env"
 });
-console.log("CORS ORIGIN:", process.env.CORS_ORIGIN);
 
 const port = process.env.PORT || 4000;
 dbConnection()
@@ -16,4 +15,5 @@ dbConnection()
     })
     .catch((err)=>{
         console.error("❌ Failed to connect to the database:", err);
+        process.exit(1);
     })
