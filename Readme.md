@@ -191,6 +191,23 @@ All APIs were tested using **Postman**. Ensure the JWT token is passed via the h
 
 ---
 
+## 🧪 API Testing (Postman)
+
+All backend APIs have been tested using **Postman** with JWT-based authentication.
+
+🔗 **Postman Collection (Public Link):**  
+https://standalone-2174.postman.co/workspace/Quizify-API-Testing-Project~60637187-43fe-4a7d-afbd-b9ab50e1408c/collection/42496775-3e8a54a9-db41-482e-ba33-1a00d98f8439?action=share&creator=42496775
+
+### Testing Flow
+1. Register a new user using `/api/auth/register`
+2. Login using `/api/auth/login` and receive JWT token
+3. Set the token in Authorization header as:
+4. Access protected User and Admin APIs
+
+> Note: Logout is handled client-side by removing the JWT token.
+
+---
+
 ## 📝 Notes
 
 * Frontend intentionally kept minimal to focus on backend architecture.
