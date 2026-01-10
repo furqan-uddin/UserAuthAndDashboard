@@ -115,6 +115,7 @@ server/
 | GET | `/api/admin/dashboard` | Admin dashboard stats |
 | GET | `/api/admin/users` | Get all users |
 | DELETE | `/api/admin/users/:id` | Delete user |
+| PUT | `/api/user/profile` | Update user profile |
 
 ---
 
